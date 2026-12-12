@@ -83,7 +83,7 @@ const ctaButtons = (label) => `<div class="pg-ctas">
     </div>`;
 
 const trust = `<ul class="trust">
-      <li>Fully insured</li><li>Every review so far is 5 stars</li><li>Text the day before</li><li>Online portal &amp; payment</li>
+      <li>£5m public liability insurance</li><li>5.0 on Google from 18 reviews</li><li>Text the day before</li><li>Online portal &amp; payment</li>
     </ul>`;
 
 function reviewBlock(placeName, offset, count) {

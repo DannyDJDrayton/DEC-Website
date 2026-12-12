@@ -231,6 +231,12 @@
   .gallery-item .ba-tag{position:absolute; top:6px; left:6px; background:rgba(20,23,26,0.8); color:#fff; font-size:0.62rem; padding:2px 8px; border-radius:6px; text-transform:uppercase; letter-spacing:0.04em; opacity:1 !important; font-family:var(--body);}
   .gallery-item .ba-tag.ba-after{background:var(--green-dark);}
   .gallery-item .ba-cap{position:absolute; bottom:6px; left:6px; right:6px; background:rgba(20,23,26,0.8); color:#fff; font-size:0.72rem; padding:4px 8px; border-radius:6px; opacity:1 !important;}
+  /* Google rating badge */
+  .google-rating { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:6px 12px; margin:14px auto 0; font-size:15px; color:#6B6F76; }
+  .google-rating .g-score { font-size:22px; font-weight:800; color:#1E2328; }
+  .google-rating .g-stars { color:#F5B301; font-size:18px; letter-spacing:1px; }
+  .google-rating .g-links { flex-basis:100%; text-align:center; }
+  .google-rating a { color:#4E7F00; font-weight:600; text-decoration:underline; }
   /* Testimonials + CTA */
   .testi-wrap{display:grid; grid-template-columns:1fr 1fr 1fr 0.9fr; gap:18px;}
   @media (max-width:980px){ .testi-wrap{grid-template-columns:1fr 1fr;} }
@@ -417,7 +423,7 @@
         <h1>Window &amp; Exterior Cleaning <span class="accent">in Market Drayton</span></h1>
         <p class="sub">Pure-water window cleaning that takes care of the frames, sills and doors too — with an online customer portal and a text the day before every visit. Regular window cleaning from £14.</p>
         <div class="trust-row">
-          <div class="trust-item"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/></svg> Fully Insured</div>
+          <div class="trust-item"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/></svg> £5m Insured</div>
           <div class="trust-item"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a5 5 0 0110-1 5 5 0 0110 1c0 5.5-7 10-7 10z"/></svg> Reliable Local Service</div>
           <div class="trust-item"><svg viewBox="0 0 24 24"><path d="M7 7h13M7 12h13M7 17h13M3 7h.01M3 12h.01M3 17h.01"/></svg> Free Quotes</div>
         </div>
@@ -497,7 +503,7 @@
       <div>
         <h2>Why Choose <span class="accent">DEC Drayton?</span></h2>
         <div class="checklist">
-          <div class="item"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Local, trusted &amp; fully insured</div>
+          <div class="item"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Local, trusted &amp; £5m insured</div>
           <div class="item"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Reliable, friendly &amp; punctual</div>
           <div class="item"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Modern equipment &amp; safe methods</div>
           <div class="item"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> No ladders: pure water from the ground, safer for your home &amp; garden</div>
@@ -511,8 +517,8 @@
           <div class="item"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Secure online payments via Stripe</div>
         </div>
         <div class="stat-row">
-          <div class="stat-card"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/></svg><div class="label">FULLY INSURED<br><span style="font-weight:400; opacity:0.6;">Your property in safe hands</span></div></div>
-          <div class="stat-card"><svg viewBox="0 0 24 24"><path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg><div class="label">5-STAR RATED<br><span style="font-weight:400; opacity:0.6;">Every review so far is 5 stars</span></div></div>
+          <div class="stat-card"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/></svg><div class="label">FULLY INSURED<br><span style="font-weight:400; opacity:0.6;">£5m public liability via Simply Business</span></div></div>
+          <div class="stat-card"><svg viewBox="0 0 24 24"><path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg><div class="label">5.0 ON GOOGLE<br><span style="font-weight:400; opacity:0.6;">18 reviews, every one 5 stars</span></div></div>
           <div class="stat-card"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a5 5 0 0110-1 5 5 0 0110 1c0 5.5-7 10-7 10z"/></svg><div class="label">LOCAL EXPERTS<br><span style="font-weight:400; opacity:0.6;">Proudly serving Market Drayton</span></div></div>
         </div>
       </div>
@@ -587,6 +593,12 @@
       <div class="section-head">
         <div class="eyebrow" style="text-align:center;">What Our Customers Say</div>
         <h2>Real Feedback, Real Results</h2>
+        <div class="google-rating">
+          <span class="g-score">5.0</span>
+          <span class="g-stars" aria-hidden="true">★★★★★</span>
+          <span class="g-count">from 18 Google reviews</span>
+          <span class="g-links"><a href="https://g.page/r/CfdAn1QAhQDBEAE" target="_blank" rel="noopener">Read them on Google</a> · <a href="https://g.page/r/CfdAn1QAhQDBEAE/review" target="_blank" rel="noopener">Leave a review</a></span>
+        </div>
       </div>
       <div class="testi-wrap" id="testiWrap">
         <div class="testi-card">
@@ -787,7 +799,7 @@ Thank you Danny- I Can’t wait to have you back! 🧽 ✨”</p>
         <div class="calc-total" id="calc-total-display">£0.00</div>
         <div class="calc-ref">Quote reference: <strong id="calc-ref-display">DEC-00000</strong></div>
         <p class="calc-result-note" id="calc-min-note" style="display:none;">This reflects our minimum charge for your property size.</p>
-        <p class="calc-result-note">This calculator is still being fine-tuned, so treat this as a starting guide — we'll confirm the exact price for free before any work begins.</p>
+        <p class="calc-result-note">This is a guide price — we'll confirm the exact price for free before any work begins.</p>
         <p class="calc-result-note"><strong>Please note:</strong> first cleans and one-off cleans are priced individually, as they take longer. This price reflects our regular ongoing clean rate. <a href="/terms#first-cleans" style="text-decoration:underline;">Why?</a></p>
 
         <!-- PRICE FEEDBACK: one-tap, anonymous. See notes at the top of the page. -->
@@ -1700,7 +1712,7 @@ Thank you Danny- I Can’t wait to have you back! 🧽 ✨”</p>
       <div class="dec-faq">
       <details><summary>How much does window cleaning cost in Market Drayton?</summary><p>Regular exterior window cleaning starts from £14 for a 1-bedroom semi-detached house, £18 for a 3-bed semi and £19 for a 3-bed detached. Conservatories are from £5 extra. First and one-off cleans are priced individually. The online calculator shows your exact price in 30 seconds with no email needed.</p></details>
       <details><summary>Which areas do you cover?</summary><p>Market Drayton and nearby villages including Sambrook, Hinstock, Norton-in-Hales, Moreton Say, Loggerheads, Sutton-upon-Tern, Newport, Hodnet, Cheswardine, Woore, Adderley, Calverhall and Audlem.</p></details>
-      <details><summary>Are you insured?</summary><p>Yes. Drayton Exterior Cleaning is fully insured, and is a trading name of Prime Event &amp; Media Solutions Ltd, a registered limited company.</p></details>
+      <details><summary>Are you insured?</summary><p>Yes. Drayton Exterior Cleaning has £5 million public liability insurance through Simply Business, covering window, gutter and fascia cleaning. A copy of the certificate is available on request. DEC is a trading name of Prime Event &amp; Media Solutions Ltd, a registered limited company.</p></details>
       <details><summary>Do you use ladders?</summary><p>No. We use pure water and lightweight poles from the ground, which is safer for you, your home and your garden, and leaves glass streak-free.</p></details>
       <details><summary>Do I need to be home?</summary><p>No, for exterior cleaning you don't need to be in, as long as we can get to the windows (for example, side gates left unlocked). You'll get a text the day before each visit.</p></details>
       <details><summary>How do I book?</summary><p>Get your price with the online calculator, then text, call, WhatsApp or send a booking request. Danny will reply within one working day to confirm your price and a date. Nothing is booked until you've agreed the price.</p></details>
@@ -1735,7 +1747,7 @@ Thank you Danny- I Can’t wait to have you back! 🧽 ✨”</p>
       "name": "Are you insured?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Drayton Exterior Cleaning is fully insured, and is a trading name of Prime Event & Media Solutions Ltd, a registered limited company."
+        "text": "Yes. Drayton Exterior Cleaning has £5 million public liability insurance through Simply Business, covering window, gutter and fascia cleaning. A copy of the certificate is available on request. DEC is a trading name of Prime Event & Media Solutions Ltd, a registered limited company."
       }
     },
     {
