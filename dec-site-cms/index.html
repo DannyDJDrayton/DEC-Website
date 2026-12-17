@@ -257,6 +257,12 @@
   .google-rating .g-stars { color:#F5B301; font-size:18px; letter-spacing:1px; }
   .google-rating .g-links { flex-basis:100%; text-align:center; }
   .g-note{ text-align:center; font-size:0.85rem; margin-top:10px; }
+  .testi-toggle{display:none;}
+  @media (max-width:640px){
+    .testi-wrap:not(.show-all) .testi-more{display:none;}
+    .testi-toggle{display:flex; justify-content:center; width:100%; min-height:48px; grid-column:1 / -1;}
+    .testi-toggle[hidden]{display:none;}
+  }
   .google-rating a { color:#4E7F00; font-weight:600; text-decoration:underline; }
   /* Testimonials + CTA */
   .testi-wrap{display:grid; grid-template-columns:1fr 1fr 1fr 0.9fr; gap:18px;}
@@ -919,18 +925,8 @@
       <div class="testi-wrap" id="testiWrap">
         <div class="testi-card">
           <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-          <p class="quote">“Would highly recommend this business. First time doing our windows today and more thorough than anyone else has ever done! Amazing job thank you!”</p>
-          <div class="who">— Chloe Spooner, Google review</div>
-        </div>
-        <div class="testi-card">
-          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
           <p class="quote">“We had Danny attend for our first window clean yesterday and couldn't be happier with the service received, he takes time and has a lot of pride in his work even wiping down window sills which we have never received such a service like this previously with other window cleaners. Our windows and doors are now gleaming! Can't recommend Danny enough, also prices are super reasonable. Thanks Danny!”</p>
           <div class="who">— Louise Briscoe, Google review</div>
-        </div>
-        <div class="testi-card">
-          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-          <p class="quote">“Great service fitted us in twice now at last minute and turns up when arranged. Nice and clean once finished definitely use again.”</p>
-          <div class="who">— Luke D, Google review</div>
         </div>
         <div class="testi-card">
           <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
@@ -939,18 +935,8 @@
         </div>
         <div class="testi-card">
           <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-          <p class="quote">“Danny did a great job of our windows, he even did the surround around our front door which was also left by the last window cleaner”</p>
-          <div class="who">— Kath, Market Drayton</div>
-        </div>
-        <div class="testi-card">
-          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-          <p class="quote">“Danny has done some commercial window cleaning on show homes across shropshire for myself and never lets me down! I would recommend his company for all aspects of window cleaning cleaning domestic and commercial!”</p>
-          <div class="who">— Matt Jenkins, Google review</div>
-        </div>
-        <div class="testi-card">
-          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-          <p class="quote">“Really good service from Drayton Exterior Cleaning. I particularly like the customer portal as it's easy to see when the next clean is due and communicate if you need to change anything. Everything feels very organised and professional. Great job on the windows too!”</p>
-          <div class="who">— Derek Shelton, Google review</div>
+          <p class="quote">“Excellent service from Drayton Exterior Cleaning. Really professional, reliable and easy to deal with from start to finish. The quality of the cleaning was excellent and everything was left looking spotless. I also really like the customer portal. It makes it easy to communicate, keep track of appointments and stay updated without having to chase anyone. Great service, good communication and very professional. I’d definitely recommend Drayton Exterior Cleaning to anyone looking for a reliable window cleaning company.”</p>
+          <div class="who">— DjTommyP, Google review</div>
         </div>
         <div class="testi-card">
           <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
@@ -959,55 +945,75 @@
         </div>
         <div class="testi-card">
           <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-          <p class="quote">“Danny came out today to do our first window clean and I am very happy with it. Danny is now our regular window cleaner, nothing was to much trouble. The whole booking system over all was so easy to do. Lovely genuine guy”</p>
-          <div class="who">— Nick Meredith, Google review</div>
-        </div>
-        <div class="testi-card">
-          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-          <p class="quote">“Very impressed- the windows look really great, was a reliable quick service from quote to the first clean and a reasonable price! Would definitely recommend, very good service with an easy to use portal for appointments/invoices.”</p>
-          <div class="who">— MBurke, Google review</div>
-        </div>
-        <div class="testi-card">
-          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-          <p class="quote">“Really friendly, competitive pricing. Looks after local people amd repeat customers. Did a really great job of my windows!”</p>
-          <div class="who">— Declan Austin, Google review</div>
-        </div>
-        <div class="testi-card">
-          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
           <p class="quote">“Danny cleaned all of our windows inside and out and the difference is amazing! He was really careful when working inside the house and left everything spotless. Such a friendly guy as well. Highly recommend Drayton Exterior Cleaning.”</p>
           <div class="who">— Teresa Peel, Google review</div>
         </div>
         <div class="testi-card">
           <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-          <p class="quote">“Excellent service from Drayton Exterior Cleaning. Really professional, reliable and easy to deal with from start to finish. The quality of the cleaning was excellent and everything was left looking spotless. I also really like the customer portal. It makes it easy to communicate, keep track of appointments and stay updated without having to chase anyone. Great service, good communication and very professional. I’d definitely recommend Drayton Exterior Cleaning to anyone looking for a reliable window cleaning company.”</p>
-          <div class="who">— DjTommyP, Google review</div>
+          <p class="quote">“Danny came out today to do our first window clean and I am very happy with it. Danny is now our regular window cleaner, nothing was to much trouble. The whole booking system over all was so easy to do. Lovely genuine guy”</p>
+          <div class="who">— Nick Meredith, Google review</div>
         </div>
-        <div class="testi-card">
+        <div class="testi-card testi-more">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="quote">“Would highly recommend this business. First time doing our windows today and more thorough than anyone else has ever done! Amazing job thank you!”</p>
+          <div class="who">— Chloe Spooner, Google review</div>
+        </div>
+        <div class="testi-card testi-more">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="quote">“Great service fitted us in twice now at last minute and turns up when arranged. Nice and clean once finished definitely use again.”</p>
+          <div class="who">— Luke D, Google review</div>
+        </div>
+        <div class="testi-card testi-more">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="quote">“Danny did a great job of our windows, he even did the surround around our front door which was also left by the last window cleaner”</p>
+          <div class="who">— Kath, Market Drayton</div>
+        </div>
+        <div class="testi-card testi-more">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="quote">“Danny has done some commercial window cleaning on show homes across shropshire for myself and never lets me down! I would recommend his company for all aspects of window cleaning cleaning domestic and commercial!”</p>
+          <div class="who">— Matt Jenkins, Google review</div>
+        </div>
+        <div class="testi-card testi-more">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="quote">“Really good service from Drayton Exterior Cleaning. I particularly like the customer portal as it's easy to see when the next clean is due and communicate if you need to change anything. Everything feels very organised and professional. Great job on the windows too!”</p>
+          <div class="who">— Derek Shelton, Google review</div>
+        </div>
+        <div class="testi-card testi-more">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="quote">“Very impressed- the windows look really great, was a reliable quick service from quote to the first clean and a reasonable price! Would definitely recommend, very good service with an easy to use portal for appointments/invoices.”</p>
+          <div class="who">— MBurke, Google review</div>
+        </div>
+        <div class="testi-card testi-more">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="quote">“Really friendly, competitive pricing. Looks after local people amd repeat customers. Did a really great job of my windows!”</p>
+          <div class="who">— Declan Austin, Google review</div>
+        </div>
+        <div class="testi-card testi-more">
           <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
           <p class="quote">“On time. Reliable and a great standard . Thanks Dan for a job well done”</p>
           <div class="who">— Alistair Graham, Google review</div>
         </div>
-        <div class="testi-card">
+        <div class="testi-card testi-more">
           <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
           <p class="quote">“Brilliant service and fabulous clean thankyou”</p>
           <div class="who">— Gemma Griffiths, Google review</div>
         </div>
-        <div class="testi-card">
+        <div class="testi-card testi-more">
           <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
           <p class="quote">“5 Star service”</p>
           <div class="who">— Emma, Market Drayton</div>
         </div>
-        <div class="testi-card">
+        <div class="testi-card testi-more">
           <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
           <p class="quote">“Highly Recommended 2nd to none. Reliable and Professional 👍🤙”</p>
           <div class="who">— Stuart, Market Drayton</div>
         </div>
-        <div class="testi-card">
+        <div class="testi-card testi-more">
           <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
           <p class="quote">“Danny has done an incredible job to all our windows and upvc - we are constantly let down by the previous guy but Danny has restored our faith! He ensured everything was gleaming and took a great deal of pride in the job! Simply incredible! The before and after speaks for itself!”</p>
           <div class="who">— Sian Cage, Market Drayton</div>
         </div>
-        <div class="testi-card">
+        <div class="testi-card testi-more">
           <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
           <p class="quote">“After seeing Danny’s advert on Facebook, I was given a simple online quote and Danny came out to have a look at the job a couple of days later. He sent me over a link to an online portal where everything to do with my window cleaning is managed and noted and so easy to access! 
 But the biggest Wow 🤩 is how my windows are so sparkly! ✨ they honestly look brand new! It’s made my whole house feel so much brighter and cleaner! If your thinking about it, do it! 
@@ -1015,22 +1021,23 @@ I promise he won’t disappoint!
 Thank you Danny- I Can’t wait to have you back! 🧽 ✨”</p>
           <div class="who">— Sam Day, Market Drayton</div>
         </div>
-        <div class="testi-card">
+        <div class="testi-card testi-more">
           <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
           <p class="quote">“Could not be any happier with my windows,Danny booked me in the very same week,he did the inside and out and the conservatory. They all look new. The attention to detail as well,could not recommend enough, thank you Danny⭐️⭐️⭐️⭐️⭐️”</p>
           <div class="who">— Tracy Louise Perry, Market Drayton</div>
         </div>
-        <div class="testi-card">
+        <div class="testi-card testi-more">
           <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
           <p class="quote">“Recently became a regular customer of DEC and couldn’t be happier! Great service and to a high standard. Easily done without me being home aswell! Highly recommend”</p>
           <div class="who">— Cass Jasmine, Market Drayton</div>
         </div>
-        <div class="testi-card">
+        <div class="testi-card testi-more">
           <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
           <p class="quote">“Hi Danny I’m so happy with the service I had to you did a great job. 
               Thanks Alan &amp; Toni”</p>
           <div class="who">— Alan &amp; Toni, Market Drayton</div>
         </div>
+        <button type="button" class="btn btn-outline-dark testi-toggle" id="testiToggle" aria-expanded="false" aria-controls="testiWrap">Show all reviews</button>
         <div class="cta-panel">
           <h3>Ready for a <span class="accent">Spotless Finish?</span></h3>
           <a class="btn btn-green" href="#calculator">Get My Price →</a>
@@ -2056,17 +2063,30 @@ Thank you Danny- I Can’t wait to have you back! 🧽 ✨”</p>
     if (!items.length) return;
     var wrap = document.getElementById('testiWrap');
     wrap.querySelectorAll('.testi-card').forEach(function(el){ el.remove(); });
-    var html = items.map(function(t){
+    var html = items.map(function(t, i){
       var n = Math.max(1, Math.min(5, parseInt(t.rating, 10) || 5));
       var q = String(t.quote || '').replace(/^\*(from google|google review)\*\s*/i, '').trim();
-      return '<div class="testi-card">' +
+      return '<div class="testi-card' + (i >= 6 ? ' testi-more' : '') + '">' +
         '<div class="stars" aria-label="' + n + ' out of 5 stars">' + '★★★★★'.slice(0, n) + '</div>' +
         '<p class="quote">“' + decEsc(q) + '”</p>' +
         '<div class="who">— ' + decEsc(String(t.name || '').trim()) + (t.location && t.location.trim() ? ', ' + decEsc(t.location.trim()) : '') + '</div>' +
       '</div>';
     }).join('');
     wrap.insertAdjacentHTML('afterbegin', html);
+    var tb = document.getElementById('testiToggle');
+    if (tb) { tb.hidden = items.length <= 6; tb.textContent = 'Show all ' + items.length + ' reviews'; }
   }).catch(function(){});
+  (function(){
+    var tb = document.getElementById('testiToggle'), wrap = document.getElementById('testiWrap');
+    if (!tb || !wrap) return;
+    tb.addEventListener('click', function(){
+      var open = wrap.classList.toggle('show-all');
+      tb.setAttribute('aria-expanded', open ? 'true' : 'false');
+      var n = wrap.querySelectorAll('.testi-card').length;
+      tb.textContent = open ? 'Show fewer reviews' : 'Show all ' + n + ' reviews';
+      if (!open) wrap.scrollIntoView({block:'start'});
+    });
+  })();
   var quoteForm = document.getElementById('quoteForm');
   if (quoteForm) {
     quoteForm.addEventListener('submit', function(e){
