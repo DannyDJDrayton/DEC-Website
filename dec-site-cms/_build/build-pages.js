@@ -385,8 +385,6 @@ function servicesIndex() {
         <p>${esc(s.lede)}</p>
         <span class="more">More about ${esc(s.name.toLowerCase())} →</span>
       </a>`).join('\n      ')}
-      <div class="area-card soon"><h2>Gutter Cleaning</h2><p>Clear gutters and free-flowing downpipes.</p><span class="tag">Coming soon</span></div>
-      <div class="area-card soon"><h2>Pressure Washing</h2><p>Driveways, patios and paths.</p><span class="tag">Coming soon</span></div>
     </div>
     ${finalCta('')}
   </div>

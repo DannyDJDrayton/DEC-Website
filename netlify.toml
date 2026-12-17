@@ -3,3 +3,14 @@
 [build]
   publish = "dec-site-cms"
   command = "node dec-site-cms/_build/build-blog.js"
+
+# Gutter clearing is not offered at the moment (Dec 2026): send old links to the services page.
+[[redirects]]
+  from = "/services/gutter-clearing/*"
+  to = "/services/"
+  status = 301
+
+[[redirects]]
+  from = "/services/gutter-clearing"
+  to = "/services/"
+  status = 301
