@@ -1,7 +1,7 @@
 /* =========================================================
    DEC festive touches — banner, fairy lights and light snow
    ---------------------------------------------------------
-   Switches itself ON from 15 November and OFF after 6 January,
+   Switches itself ON from 15 November and OFF from 4 January,
    so nothing needs removing after Christmas.
 
    To turn it off early: change FESTIVE_ENABLED to false.
@@ -10,14 +10,23 @@
 (function () {
   var FESTIVE_ENABLED = true;
 
-  var BANNER_TEXT = 'Christmas is coming! Get your windows gleaming before the family arrives.';
+  // Wording changes by date (last clean before Christmas 22 Dec, back 4 Jan).
+  // Update these each year.
+  var LAST_CLEAN = new Date(2026, 11, 22, 23, 59); // 22 Dec 2026
+  var BACK_ON = new Date(2027, 0, 4);              // 4 Jan 2027
+  var now = new Date();
+  var BANNER_TEXT = now <= LAST_CLEAN
+    ? 'Last cleans before Christmas: Tue 22 Dec. Now booking January cleans from Mon 4 Jan.'
+    : (now < BACK_ON
+      ? 'Merry Christmas! We\u2019re back cleaning from Mon 4 Jan. Get your price now to book a January clean.'
+      : 'Happy New Year! We\u2019re back cleaning. Book your first clean of 2027.');
   var BANNER_LINK_TEXT = 'Get my price';
   var BANNER_LINK = '/#calculator';
 
   // ---- Is it the festive season? (15 Nov – 6 Jan) ----
   function inSeason() {
     var d = new Date(), m = d.getMonth(), day = d.getDate(); // m: 0 = Jan
-    return (m === 10 && day >= 15) || m === 11 || (m === 0 && day <= 6);
+    return (m === 10 && day >= 15) || m === 11 || (m === 0 && day <= 3);
   }
   var forced = /[?&]festive=1\b/.test(location.search);
   if (!FESTIVE_ENABLED || (!inSeason() && !forced)) return;
@@ -53,6 +62,7 @@
     '.dec-snow{position:fixed;inset:0;pointer-events:none;z-index:40;overflow:hidden;}' +
     '.dec-snow span{position:absolute;top:-12px;border-radius:50%;background:#C9D6E3;box-shadow:0 0 3px rgba(120,140,160,.5);opacity:.75;animation:decFall linear infinite;}' +
     '@keyframes decFall{0%{transform:translate3d(0,-12px,0)}100%{transform:translate3d(var(--drift),105vh,0)}}' +
+    '@media (max-width:600px){.dec-xmas-bar{font-size:.8rem;line-height:1.35}.dec-xmas-bar .in{padding:7px 44px 7px 12px;gap:6px 10px}.dec-xmas-bar a.go{display:none}}' +
     '@media print{.dec-xmas-bar,.dec-lights,.dec-snow{display:none!important;}}';
 
   function init() {

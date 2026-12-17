@@ -61,7 +61,6 @@
     "makesOffer": [
     { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Window Cleaning" } },
     { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Interior Window Cleaning" } },
-    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Gutter Clearing" } },
     { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Conservatory Cleaning" } },
     { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Fascias & Soffits Cleaning" } },
     { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Exterior Property Cleaning" } }
@@ -86,7 +85,7 @@
   :root{
     --black:#14171A; --black-soft:#1D2124;
     --white:#FFFFFF; --offwhite:#F7F8F6;
-    --green:#4CAF3C; --green-dark:#3A8A2E; --green-tint:#EAF6E7;
+    --green:#72B600; --green-dark:#3F6E00; --green-text:#4E7D00; --green-tint:#EAF6E7; --charcoal:#1E2328;
     --grey:#4A4A4A; --line:rgba(20,23,26,0.12);
     --display:'Space Grotesk',sans-serif; --body:'Inter',sans-serif; --mono:'Inter',sans-serif;
     --radius:12px;
@@ -101,8 +100,8 @@
   .eyebrow{font-family:var(--mono); font-size:0.76rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--green-dark); font-weight:600; margin-bottom:12px;}
   /* Buttons */
   .btn{display:inline-flex; align-items:center; gap:8px; font-family:var(--body); font-weight:700; font-size:0.94rem; padding:13px 24px; border-radius:8px; border:2px solid transparent; cursor:pointer; transition:transform .15s ease, box-shadow .15s ease;}
-  .btn-green{background:var(--green); color:#fff; box-shadow:0 6px 16px rgba(76,175,60,0.3);}
-  .btn-green:hover{background:var(--green-dark); transform:translateY(-1px);}
+  .btn-green{background:var(--green); color:var(--charcoal); box-shadow:0 6px 16px rgba(114,182,0,0.3);}
+  .btn-green:hover{background:#82C800; transform:translateY(-1px);}
   .btn-outline-dark{background:transparent; border-color:var(--black); color:var(--black);}
   .btn-outline-dark:hover{background:var(--black); color:#fff;}
   .btn-outline-white{background:transparent; border-color:rgba(255,255,255,0.4); color:#fff;}
@@ -143,26 +142,29 @@
   .hero-inner{display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center;}
   @media (max-width:900px){ .hero-inner{grid-template-columns:1fr;} }
   .hero h1{font-size:clamp(2.1rem,4.2vw,3.1rem); font-weight:800; line-height:1.08;}
-  .hero h1 .accent{color:var(--green);}
+  .hero h1 .accent{color:var(--green-text);}
   .hero .sub{margin-top:16px; font-size:1.05rem; opacity:0.85; max-width:460px;}
   .trust-row{display:flex; gap:22px; margin-top:26px; flex-wrap:wrap;}
   .trust-item{display:flex; align-items:center; gap:8px; font-size:0.86rem; font-weight:600; color:var(--black);}
   .trust-item svg{width:18px; height:18px; stroke:var(--green); fill:none; stroke-width:2;}
   .hero .cta-row{display:flex; gap:14px; margin-top:28px; flex-wrap:wrap;}
-  .hero-phone-cta{display:flex; width:fit-content; align-items:center; gap:14px; background:var(--black); color:#fff; padding:14px 22px; border-radius:12px; margin-top:16px; box-shadow:0 10px 24px rgba(20,23,26,0.18); transition:transform .15s ease;}
-  .hero-phone-cta:hover{transform:translateY(-1px);}
-  .hero-phone-icon{width:42px; height:42px; border-radius:50%; background:var(--green); display:flex; align-items:center; justify-content:center; font-size:1.25rem; flex:none;}
-  .hero-phone-text{display:flex; flex-direction:column; line-height:1.2;}
-  .hero-phone-label{font-family:var(--mono); font-size:0.68rem; text-transform:uppercase; letter-spacing:0.06em; opacity:0.65;}
-  .hero-phone-number{font-family:var(--display); font-weight:800; font-size:1.4rem; letter-spacing:-0.01em;}
-  @media (max-width:480px){ .hero-phone-number{font-size:1.2rem;} }
-  .hero-whatsapp-cta{display:flex; width:fit-content; align-items:center; gap:14px; background:#25D366; color:#fff; padding:14px 22px; border-radius:12px; margin-top:12px; box-shadow:0 10px 24px rgba(37,211,102,0.28); transition:transform .15s ease;}
-  .hero-whatsapp-cta:hover{transform:translateY(-1px);}
-  .hero-whatsapp-icon{width:42px; height:42px; border-radius:50%; background:rgba(255,255,255,0.22); display:flex; align-items:center; justify-content:center; font-size:1.25rem; flex:none;}
-  .hero-whatsapp-text{display:flex; flex-direction:column; line-height:1.2;}
-  .hero-whatsapp-label{font-family:var(--mono); font-size:0.68rem; text-transform:uppercase; letter-spacing:0.06em; opacity:0.85;}
-  .hero-whatsapp-number{font-family:var(--display); font-weight:800; font-size:1.4rem; letter-spacing:-0.01em;}
-  @media (max-width:480px){ .hero-whatsapp-number{font-size:1.2rem;} }
+  .btn-main{font-size:1.02rem; padding:16px 28px;}
+  .contact-row{display:flex; gap:12px; margin-top:14px; flex-wrap:wrap;}
+  .btn-contact{min-height:48px; padding:11px 20px; font-size:0.98rem;}
+  .btn-whatsapp{background:#25D366; color:var(--charcoal);}
+  .btn-whatsapp:hover{background:#3BE27A;}
+  .btn .ico{width:18px; height:18px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; flex:none;}
+  .hero-alt{margin-top:14px; font-size:0.92rem;}
+  .hero-alt a{color:var(--green-dark); font-weight:700; text-decoration:underline; text-underline-offset:3px; display:inline-block; padding:10px 0;}
+  @media (max-width:560px){
+    .hero{padding:32px 0 48px;}
+    .hero .sub{font-size:1rem;}
+    .hero .cta-row{margin-top:22px;}
+    .trust-row{gap:8px 18px; margin-top:18px;}
+    .hero .eyebrow{margin-bottom:8px;}
+    .btn-main{width:100%; justify-content:center;}
+    .contact-row .btn-contact{flex:1 1 0; justify-content:center; padding:11px 12px;}
+  }
   .hero-photo{
     aspect-ratio:4/3.4; border-radius:16px; overflow:hidden; position:relative;
     background:var(--black);
@@ -180,7 +182,7 @@
   .dec-price-note{text-align:center; max-width:640px; margin:20px auto 0; font-size:0.9rem; opacity:0.75;}
   .dec-steps{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px; counter-reset:step; list-style:none; padding:0; margin:0;}
   .dec-steps li{background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:22px; counter-increment:step;}
-  .dec-steps li::before{content:counter(step); display:inline-flex; width:32px; height:32px; border-radius:50%; background:var(--green); color:#fff; font-weight:800; align-items:center; justify-content:center; margin-bottom:10px;}
+  .dec-steps li::before{content:counter(step); display:inline-flex; width:32px; height:32px; border-radius:50%; background:var(--green); color:var(--charcoal); font-weight:800; align-items:center; justify-content:center; margin-bottom:10px;}
   .dec-steps h3{font-size:1.05rem; margin-bottom:6px;}
   .dec-faq{max-width:760px; margin:0 auto;}
   .dec-faq details{border-bottom:1px solid var(--line); padding:16px 0;}
@@ -191,6 +193,13 @@
   .section-head h2{font-size:clamp(1.7rem,3vw,2.2rem); font-weight:800;}
   .section-head p{margin-top:12px; opacity:0.75;}
   .services-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:22px;}
+  @media (min-width:901px){
+    .services-grid{grid-template-columns:repeat(6,1fr);}
+    .services-grid > .service-card{grid-column:span 2;}
+    /* 5 cards: centre the two on the second row */
+    .services-grid > .service-card:nth-child(4):nth-last-child(2){grid-column:2 / span 2;}
+  }
+  .service-card h3:not(:has(a)){padding:10px 4px;}
   @media (max-width:900px){ .services-grid{grid-template-columns:repeat(2,1fr);} }
   @media (max-width:600px){ .services-grid{grid-template-columns:1fr;} }
   .service-card{border:1px solid var(--line); border-radius:var(--radius); padding:26px 22px; text-align:center; transition:transform .15s ease, box-shadow .15s ease, border-color .15s ease;}
@@ -276,11 +285,11 @@
   .area-tag{font-family:var(--mono); font-size:0.82rem; padding:9px 16px; border-radius:999px; border:1px solid var(--line); background:#fff;}
   a.area-tag{text-decoration:none; color:inherit; transition:border-color .15s ease, color .15s ease;}
   a.area-tag:hover{border-color:var(--green-dark); color:var(--green-dark);}
-  a.area-tag.primary:hover{color:#fff; background:var(--green-dark);}
-  .svc-link{color:inherit; text-decoration:none;}
+  a.area-tag.primary:hover{color:var(--charcoal); background:#82C800;}
+  .svc-link{color:inherit; text-decoration:none; display:inline-block; padding:10px 4px;}
   .svc-link::after{content:" \2192"; color:var(--green-dark);}
   .svc-link:hover{color:var(--green-dark);}
-  .area-tag.primary{background:var(--green); color:#fff; border-color:var(--green); font-weight:700;}
+  .area-tag.primary{background:var(--green); color:var(--charcoal); border-color:var(--green); font-weight:700;}
   /* Footer */
   footer{background:var(--black); color:#fff; padding:52px 0 26px;}
   .footer-top{display:grid; grid-template-columns:1.3fr 1fr 1fr 1fr; gap:36px; padding-bottom:32px; border-bottom:1px solid rgba(255,255,255,0.14);}
@@ -289,7 +298,10 @@
   .footer-brand .mark span{color:var(--green);}
   .footer-brand p{margin-top:10px; opacity:0.6; font-size:0.86rem; max-width:220px;}
   .footer-col h4{font-size:0.74rem; text-transform:uppercase; letter-spacing:0.06em; opacity:0.5; font-weight:700; margin-bottom:12px;}
-  .footer-col a, .footer-col p{display:block; font-size:0.88rem; opacity:0.82; margin-bottom:9px;}
+  .footer-col a, .footer-col p{display:flex; align-items:center; gap:8px; font-size:0.88rem; opacity:0.82; margin-bottom:0; min-height:44px;}
+  .footer-col .ico{width:16px; height:16px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; flex:none;}
+  .google-rating .g-links a{display:inline-block; padding:12px 6px; text-decoration:underline; text-underline-offset:3px;}
+  a.area-tag{display:inline-flex; align-items:center; min-height:44px;}
   .social-row{display:flex; gap:10px; margin-top:4px;}
   .social-row a{width:32px; height:32px; border-radius:50%; border:1px solid rgba(255,255,255,0.25); display:flex; align-items:center; justify-content:center; font-size:0.75rem;}
   .footer-bottom{display:flex; justify-content:space-between; align-items:center; padding-top:20px; flex-wrap:wrap; gap:10px;}
@@ -313,14 +325,14 @@
   .motion-ok .hero .sub,
   .motion-ok .hero .trust-row,
   .motion-ok .hero .cta-row,
-  .motion-ok .hero .hero-phone-cta,
-  .motion-ok .hero .hero-whatsapp-cta{ animation:dec-rise .5s var(--ease-out) both; }
+  .motion-ok .hero .contact-row,
+  .motion-ok .hero .hero-alt{ animation:dec-rise .5s var(--ease-out) both; }
   .motion-ok .hero h1{ animation-delay:.06s; }
   .motion-ok .hero .sub{ animation-delay:.12s; }
   .motion-ok .hero .trust-row{ animation-delay:.18s; }
   .motion-ok .hero .cta-row{ animation-delay:.24s; }
-  .motion-ok .hero .hero-phone-cta{ animation-delay:.30s; }
-  .motion-ok .hero .hero-whatsapp-cta{ animation-delay:.34s; }
+  .motion-ok .hero .contact-row{ animation-delay:.30s; }
+  .motion-ok .hero .hero-alt{ animation-delay:.34s; }
   .motion-ok .hero-photo::after{
     content:""; position:absolute; top:-10%; bottom:-10%; left:0; width:55%; pointer-events:none;
     background:linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.10) 35%, rgba(255,255,255,0.55) 50%, rgba(255,255,255,0.10) 65%, rgba(255,255,255,0) 100%);
@@ -393,7 +405,7 @@
 <header>
   <div class="wrap nav">
         <a class="brand" href="#top">
-      <img src="content/uploads/dec-logo.png" alt="Drayton Exterior Cleaning" style="height:48px;width:auto;">
+      <img src="/content/uploads/dec-logo-header.png" alt="Drayton Exterior Cleaning" width="64" height="48" style="height:48px;width:auto;">
     </a>
     <nav class="links">
       <a href="#services">Services</a>
@@ -439,23 +451,13 @@
           <div class="trust-item"><svg viewBox="0 0 24 24"><path d="M7 7h13M7 12h13M7 17h13M3 7h.01M3 12h.01M3 17h.01"/></svg> Free Quotes</div>
         </div>
         <div class="cta-row">
-          <a class="btn btn-green" href="#calculator">Get My Price in 30 Seconds →</a>
-          <a class="btn btn-outline-dark" href="#booking">Request a Free Quote</a>
+          <a class="btn btn-green btn-main" href="#calculator">Get My Price in 30 Seconds →</a>
         </div>
-        <a href="tel:+447367298499" class="tel-link hero-phone-cta">
-          <span class="hero-phone-icon">📞</span>
-          <span class="hero-phone-text">
-            <span class="hero-phone-label">Call us now</span>
-            <span class="hero-phone-number" id="heroPhoneNumber">07367 298 499</span>
-          </span>
-        </a>
-        <a href="https://wa.me/447367298499" class="whatsapp-link hero-whatsapp-cta" target="_blank" rel="noopener">
-          <span class="hero-whatsapp-icon">💬</span>
-          <span class="hero-whatsapp-text">
-            <span class="hero-whatsapp-label">Message us on</span>
-            <span class="hero-whatsapp-number">WhatsApp</span>
-          </span>
-        </a>
+        <div class="contact-row">
+          <a href="tel:+447367298499" class="tel-link btn btn-outline-dark btn-contact"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span id="heroPhoneNumber">07367 298 499</span></a>
+          <a href="https://wa.me/447367298499" class="whatsapp-link btn btn-whatsapp btn-contact" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>WhatsApp</a>
+        </div>
+        <p class="hero-alt">Prefer to send details or photos? <a href="#booking">Send a booking request</a></p>
       </div>
       <div class="hero-photo" id="heroPhoto" role="img" aria-label="Danny from Drayton Exterior Cleaning at work" style="background-image:url(/content/uploads/dd-3569.jpg); background-size:cover; background-position:center;"></div>
     </div>
@@ -477,18 +479,6 @@
           <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M3 10l9-7 9 7v9a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><rect x="9" y="13" width="6" height="6"/></svg></div>
           <h3><a class="svc-link" href="/services/interior-window-cleaning/">Interior Window Cleaning</a></h3>
           <p>A spotless finish inside as well as out, booked separately from our standard exterior clean.</p>
-        </div>
-        <div class="service-card">
-          <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16v6H4zM6 10v10M18 10v10M6 20h12"/></svg></div>
-          <h3><a class="svc-link" href="/services/gutter-clearing/">Gutter Clearing</a></h3>
-          <p>Leaves, moss &amp; sludge vacuumed out from the ground, with before &amp; after camera footage.</p>
-          <a class="coming-soon-tag" href="/services/gutter-clearing/#book" style="text-decoration:none;">New &middot; Book now</a>
-        </div>
-        <div class="service-card coming-soon">
-          <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M3 20l6-16h6l6 16M7 14h10"/></svg></div>
-          <h3>Pressure Washing</h3>
-          <p>Powerful cleaning for driveways, patios, paths &amp; more.</p>
-          <span class="coming-soon-tag">Coming Soon</span>
         </div>
         <div class="service-card">
           <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M12 3l8 6v12H4V9z"/></svg></div>
@@ -566,113 +556,6 @@
     <p class="dec-price-note">Conservatories from £5 extra. First and one-off cleans are priced individually. Use the calculator for your exact price, with no email needed.</p>
   </div>
 </section>
-  <!-- GALLERY -->
-  <section id="gallery">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="eyebrow" style="text-align:center;">Our Results</div>
-        <h2>See the Difference</h2>
-        <p>Real jobs around Market Drayton. Tap any photo to see it full size.</p>
-      </div>
-      <div class="gallery-grid" id="galleryGrid">
-        <div class="gallery-item ba-item">
-          <div class="ba-half"><img src="/content/uploads/before.jpg" alt="Before window cleaning in Market Drayton — job 1" loading="lazy" decoding="async" width="600" height="600" data-full="/content/uploads/before.jpg"><span class="ba-tag">Before</span></div>
-          <div class="ba-half"><img src="/content/uploads/after.jpg" alt="After window cleaning in Market Drayton — job 1" loading="lazy" decoding="async" width="600" height="600" data-full="/content/uploads/after.jpg"><span class="ba-tag ba-after">After</span></div>
-        </div>
-        <div class="gallery-item ba-item">
-          <div class="ba-half"><img src="/content/uploads/img_6696.jpeg" alt="Before window cleaning in Market Drayton — job 2" loading="lazy" decoding="async" width="600" height="600" data-full="/content/uploads/img_6696.jpeg"><span class="ba-tag">Before</span></div>
-          <div class="ba-half"><img src="/content/uploads/img_6697.jpeg" alt="After window cleaning in Market Drayton — job 2" loading="lazy" decoding="async" width="600" height="600" data-full="/content/uploads/img_6697.jpeg"><span class="ba-tag ba-after">After</span></div>
-        </div>
-        <div class="gallery-item ba-item">
-          <div class="ba-half"><img src="/content/uploads/img_6705.jpeg" alt="Before window cleaning in Market Drayton — job 3" loading="lazy" decoding="async" width="600" height="600" data-full="/content/uploads/img_6705.jpeg"><span class="ba-tag">Before</span></div>
-          <div class="ba-half"><img src="/content/uploads/img_6707.jpeg" alt="After window cleaning in Market Drayton — job 3" loading="lazy" decoding="async" width="600" height="600" data-full="/content/uploads/img_6707.jpeg"><span class="ba-tag ba-after">After</span></div>
-        </div>
-        <div class="gallery-item ba-item">
-          <div class="ba-half"><img src="/content/uploads/img_6775.jpeg" alt="Before window cleaning in Market Drayton — job 4" loading="lazy" decoding="async" width="600" height="600" data-full="/content/uploads/img_6775.jpeg"><span class="ba-tag">Before</span></div>
-          <div class="ba-half"><img src="/content/uploads/img_6781.jpeg" alt="After window cleaning in Market Drayton — job 4" loading="lazy" decoding="async" width="600" height="600" data-full="/content/uploads/img_6781.jpeg"><span class="ba-tag ba-after">After</span></div>
-        </div>
-        <div class="gallery-item ba-item">
-          <div class="ba-half"><img src="/content/uploads/img_6809.jpeg" alt="Before window cleaning in Market Drayton — job 5" loading="lazy" decoding="async" width="600" height="600" data-full="/content/uploads/img_6809.jpeg"><span class="ba-tag">Before</span></div>
-          <div class="ba-half"><img src="/content/uploads/img_6814.jpeg" alt="After window cleaning in Market Drayton — job 5" loading="lazy" decoding="async" width="600" height="600" data-full="/content/uploads/img_6814.jpeg"><span class="ba-tag ba-after">After</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <!-- TESTIMONIALS + CTA -->
-  <section id="reviews">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="eyebrow" style="text-align:center;">What Our Customers Say</div>
-        <h2>Real Feedback, Real Results</h2>
-        <div class="google-rating">
-          <span class="g-score">5.0</span>
-          <span class="g-stars" aria-hidden="true">★★★★★</span>
-          <span class="g-count">from 18 Google reviews</span>
-          <span class="g-links"><a href="https://g.page/r/CfdAn1QAhQDBEAE" target="_blank" rel="noopener">Read them on Google</a> · <a href="https://g.page/r/CfdAn1QAhQDBEAE/review" target="_blank" rel="noopener">Leave a review</a></span>
-        </div>
-      </div>
-      <div class="testi-wrap" id="testiWrap">
-        <div class="testi-card">
-          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-          <p class="quote">“Danny did a great job of our windows, he even did the surround around our front door which was also left by the last window cleaner”</p>
-          <div class="who">— Kath, Market Drayton</div>
-        </div>
-        <div class="testi-card">
-          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-          <p class="quote">“Danny has done some commercial window cleaning on show homes across shropshire for myself and never lets me down! I would recommend his company for all aspects of window cleaning cleaning domestic and commercial!”</p>
-          <div class="who">— Matt Jenkins, Shropshire</div>
-        </div>
-        <div class="testi-card">
-          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-          <p class="quote">“Really good service from Drayton Exterior Cleaning. I particularly like the customer portal as it&#x27;s easy to see when the next clean is due and communicate if you need to change anything. Everything feels very organised and professional. Great job on the windows too!”</p>
-          <div class="who">— Derek Shelton</div>
-        </div>
-        <div class="testi-card">
-          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-          <p class="quote">“5 Star service”</p>
-          <div class="who">— Emma, Market Drayton</div>
-        </div>
-        <div class="testi-card">
-          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-          <p class="quote">“Highly Recommended 2nd to none. Reliable and Professional 👍🤙”</p>
-          <div class="who">— Stuart, Market Drayton</div>
-        </div>
-        <div class="testi-card">
-          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-          <p class="quote">“Danny has done an incredible job to all our windows and upvc - we are constantly let down by the previous guy but Danny has restored our faith! He ensured everything was gleaming and took a great deal of pride in the job! Simply incredible! The before and after speaks for itself!”</p>
-          <div class="who">— Sian Cage, Market Drayton</div>
-        </div>
-        <div class="testi-card">
-          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-          <p class="quote">“After seeing Danny’s advert on Facebook, I was given a simple online quote and Danny came out to have a look at the job a couple of days later. He sent me over a link to an online portal where everything to do with my window cleaning is managed and noted and so easy to access! 
-But the biggest Wow 🤩 is how my windows are so sparkly! ✨ they honestly look brand new! It’s made my whole house feel so much brighter and cleaner! If your thinking about it, do it! 
-I promise he won’t disappoint! 
-Thank you Danny- I Can’t wait to have you back! 🧽 ✨”</p>
-          <div class="who">— Sam Day, Market Drayton</div>
-        </div>
-        <div class="cta-panel">
-          <h3>Ready for a <span class="accent">Spotless Finish?</span></h3>
-          <a class="btn btn-green" href="#calculator">Get My Price →</a>
-          <a class="btn btn-outline-white tel-link" href="tel:+447367298499">📞 Call Now</a>
-        </div>
-      </div>
-    </div>
-  </section>
-  <!-- REFER A FRIEND (added Dec 2026) -->
-  <section id="refer" class="refer-band">
-    <div class="wrap refer-inner">
-      <div>
-        <div class="eyebrow">Refer a friend</div>
-        <h2>Recommend a friend, get <span class="accent">£5 off</span> your next clean</h2>
-        <p>Already a DEC customer? When a friend or neighbour you recommend signs up for a regular window clean, you get £5 off your next clean.</p>
-        <p class="refer-small">Just ask them to mention your name when they get in touch. The £5 comes off once their regular clean is booked in.</p>
-      </div>
-      <div class="refer-cta">
-        <a class="btn btn-green" href="https://wa.me/447367298499?text=Hi%20Danny%2C%20I%27d%20like%20to%20recommend%20a%20friend" target="_blank" rel="noopener">Tell Danny on WhatsApp →</a>
-        <a class="btn btn-outline-white" href="#calculator">Send them to the price calculator</a>
-      </div>
-    </div>
-  </section>
 <!--
   ============================================================
   DEC — Live Pricing Calculator (GDPR-friendly: no email required)
@@ -986,6 +869,113 @@ Thank you Danny- I Can’t wait to have you back! 🧽 ✨”</p>
     </form>
   </div>
 </section>
+  <!-- GALLERY -->
+  <section id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow" style="text-align:center;">Our Results</div>
+        <h2>See the Difference</h2>
+        <p>Real jobs around Market Drayton. Tap any photo to see it full size.</p>
+      </div>
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="gallery-item ba-item">
+          <div class="ba-half"><img src="/content/uploads/before.jpg" alt="Before window cleaning in Market Drayton — job 1" loading="lazy" decoding="async" width="600" height="600" data-full="/content/uploads/before.jpg"><span class="ba-tag">Before</span></div>
+          <div class="ba-half"><img src="/content/uploads/after.jpg" alt="After window cleaning in Market Drayton — job 1" loading="lazy" decoding="async" width="600" height="600" data-full="/content/uploads/after.jpg"><span class="ba-tag ba-after">After</span></div>
+        </div>
+        <div class="gallery-item ba-item">
+          <div class="ba-half"><img src="/content/uploads/img_6696.jpeg" alt="Before window cleaning in Market Drayton — job 2" loading="lazy" decoding="async" width="600" height="600" data-full="/content/uploads/img_6696.jpeg"><span class="ba-tag">Before</span></div>
+          <div class="ba-half"><img src="/content/uploads/img_6697.jpeg" alt="After window cleaning in Market Drayton — job 2" loading="lazy" decoding="async" width="600" height="600" data-full="/content/uploads/img_6697.jpeg"><span class="ba-tag ba-after">After</span></div>
+        </div>
+        <div class="gallery-item ba-item">
+          <div class="ba-half"><img src="/content/uploads/img_6705.jpeg" alt="Before window cleaning in Market Drayton — job 3" loading="lazy" decoding="async" width="600" height="600" data-full="/content/uploads/img_6705.jpeg"><span class="ba-tag">Before</span></div>
+          <div class="ba-half"><img src="/content/uploads/img_6707.jpeg" alt="After window cleaning in Market Drayton — job 3" loading="lazy" decoding="async" width="600" height="600" data-full="/content/uploads/img_6707.jpeg"><span class="ba-tag ba-after">After</span></div>
+        </div>
+        <div class="gallery-item ba-item">
+          <div class="ba-half"><img src="/content/uploads/img_6775.jpeg" alt="Before window cleaning in Market Drayton — job 4" loading="lazy" decoding="async" width="600" height="600" data-full="/content/uploads/img_6775.jpeg"><span class="ba-tag">Before</span></div>
+          <div class="ba-half"><img src="/content/uploads/img_6781.jpeg" alt="After window cleaning in Market Drayton — job 4" loading="lazy" decoding="async" width="600" height="600" data-full="/content/uploads/img_6781.jpeg"><span class="ba-tag ba-after">After</span></div>
+        </div>
+        <div class="gallery-item ba-item">
+          <div class="ba-half"><img src="/content/uploads/img_6809.jpeg" alt="Before window cleaning in Market Drayton — job 5" loading="lazy" decoding="async" width="600" height="600" data-full="/content/uploads/img_6809.jpeg"><span class="ba-tag">Before</span></div>
+          <div class="ba-half"><img src="/content/uploads/img_6814.jpeg" alt="After window cleaning in Market Drayton — job 5" loading="lazy" decoding="async" width="600" height="600" data-full="/content/uploads/img_6814.jpeg"><span class="ba-tag ba-after">After</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- TESTIMONIALS + CTA -->
+  <section id="reviews">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow" style="text-align:center;">What Our Customers Say</div>
+        <h2>Real Feedback, Real Results</h2>
+        <div class="google-rating">
+          <span class="g-score">5.0</span>
+          <span class="g-stars" aria-hidden="true">★★★★★</span>
+          <span class="g-count">from 18 Google reviews</span>
+          <span class="g-links"><a href="https://g.page/r/CfdAn1QAhQDBEAE" target="_blank" rel="noopener">Read them on Google</a> · <a href="https://g.page/r/CfdAn1QAhQDBEAE/review" target="_blank" rel="noopener">Leave a review</a></span>
+        </div>
+      </div>
+      <div class="testi-wrap" id="testiWrap">
+        <div class="testi-card">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="quote">“Danny did a great job of our windows, he even did the surround around our front door which was also left by the last window cleaner”</p>
+          <div class="who">— Kath, Market Drayton</div>
+        </div>
+        <div class="testi-card">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="quote">“Danny has done some commercial window cleaning on show homes across shropshire for myself and never lets me down! I would recommend his company for all aspects of window cleaning cleaning domestic and commercial!”</p>
+          <div class="who">— Matt Jenkins, Shropshire</div>
+        </div>
+        <div class="testi-card">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="quote">“Really good service from Drayton Exterior Cleaning. I particularly like the customer portal as it&#x27;s easy to see when the next clean is due and communicate if you need to change anything. Everything feels very organised and professional. Great job on the windows too!”</p>
+          <div class="who">— Derek Shelton</div>
+        </div>
+        <div class="testi-card">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="quote">“5 Star service”</p>
+          <div class="who">— Emma, Market Drayton</div>
+        </div>
+        <div class="testi-card">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="quote">“Highly Recommended 2nd to none. Reliable and Professional 👍🤙”</p>
+          <div class="who">— Stuart, Market Drayton</div>
+        </div>
+        <div class="testi-card">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="quote">“Danny has done an incredible job to all our windows and upvc - we are constantly let down by the previous guy but Danny has restored our faith! He ensured everything was gleaming and took a great deal of pride in the job! Simply incredible! The before and after speaks for itself!”</p>
+          <div class="who">— Sian Cage, Market Drayton</div>
+        </div>
+        <div class="testi-card">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="quote">“After seeing Danny’s advert on Facebook, I was given a simple online quote and Danny came out to have a look at the job a couple of days later. He sent me over a link to an online portal where everything to do with my window cleaning is managed and noted and so easy to access! 
+But the biggest Wow 🤩 is how my windows are so sparkly! ✨ they honestly look brand new! It’s made my whole house feel so much brighter and cleaner! If your thinking about it, do it! 
+I promise he won’t disappoint! 
+Thank you Danny- I Can’t wait to have you back! 🧽 ✨”</p>
+          <div class="who">— Sam Day, Market Drayton</div>
+        </div>
+        <div class="cta-panel">
+          <h3>Ready for a <span class="accent">Spotless Finish?</span></h3>
+          <a class="btn btn-green" href="#calculator">Get My Price →</a>
+          <a class="btn btn-outline-white tel-link" href="tel:+447367298499"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- REFER A FRIEND (added Dec 2026) -->
+  <section id="refer" class="refer-band">
+    <div class="wrap refer-inner">
+      <div>
+        <div class="eyebrow">Refer a friend</div>
+        <h2>Recommend a friend, get <span class="accent">£5 off</span> your next clean</h2>
+        <p>Already a DEC customer? When a friend or neighbour you recommend signs up for a regular window clean, you get £5 off your next clean.</p>
+        <p class="refer-small">Just ask them to mention your name when they get in touch. The £5 comes off once their regular clean is booked in.</p>
+      </div>
+      <div class="refer-cta">
+        <a class="btn btn-green" href="https://wa.me/447367298499?text=Hi%20Danny%2C%20I%27d%20like%20to%20recommend%20a%20friend" target="_blank" rel="noopener">Tell Danny on WhatsApp →</a>
+        <a class="btn btn-outline-white" href="#calculator">Send them to the price calculator</a>
+      </div>
+    </div>
+  </section>
 
 <style>
   .calc-eval-badge{
@@ -1032,7 +1022,7 @@ Thank you Danny- I Can’t wait to have you back! 🧽 ✨”</p>
 
   .calc-stepper{ display:flex; align-items:center; gap:0; flex:none; }
   .calc-step-btn{
-    width:30px; height:30px; border-radius:50%; border:1.5px solid var(--line);
+    width:44px; height:44px; border-radius:50%; border:1.5px solid var(--line);
     background:#fff; color:var(--black); font-family:var(--display); font-weight:700; font-size:1rem;
     line-height:1; cursor:pointer; display:flex; align-items:center; justify-content:center;
     transition:border-color .15s ease, color .15s ease, background .15s ease;
@@ -1686,8 +1676,6 @@ Thank you Danny- I Can’t wait to have you back! 🧽 ✨”</p>
                             <select id="service" name="Service">
                 <option>Window Cleaning</option>
                 <option>Interior Window Cleaning</option>
-                <option>Gutter Clearing</option>
-                <option>Pressure Washing (Coming Soon)</option>
                 <option>Conservatory Cleaning</option>
                 <option>Fascias &amp; Soffits</option>
                 <option>Exterior Property Cleaning</option>
@@ -1851,7 +1839,7 @@ Thank you Danny- I Can’t wait to have you back! 🧽 ✨”</p>
         <a class="area-tag" href="/areas/calverhall/">Calverhall</a>
         <a class="area-tag" href="/areas/audlem/">Audlem</a>
       </div>
-      <p style="text-align:center; margin-top:18px;"><a href="/areas/" style="font-weight:700; color:var(--green-dark);">See every area we cover &rarr;</a></p>
+      <p style="text-align:center; margin-top:18px;"><a href="/areas/" style="font-weight:700; color:var(--green-dark); display:inline-block; padding:12px 6px;">See every area we cover &rarr;</a></p>
     </div>
   </section>
 </main>
@@ -1864,10 +1852,10 @@ Thank you Danny- I Can’t wait to have you back! 🧽 ✨”</p>
       </div>
       <div class="footer-col">
         <h4>Contact Us</h4>
-        <a href="tel:+447367298499" class="tel-link" id="footerPhoneText">📞 07367 298 499</a>
-        <a href="https://wa.me/447367298499" class="whatsapp-link" target="_blank" rel="noopener">💬 WhatsApp us</a>
-        <a href="mailto:hello@draytonclean.co.uk">✉ hello@draytonclean.co.uk</a>
-        <p>📍 Market Drayton, Shropshire</p>
+        <a href="tel:+447367298499" class="tel-link"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span id="footerPhoneText">07367 298 499</span></a>
+        <a href="https://wa.me/447367298499" class="whatsapp-link" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>WhatsApp us</a>
+        <a href="mailto:hello@draytonclean.co.uk"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>hello@draytonclean.co.uk</a>
+        <p><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Market Drayton, Shropshire</p>
       </div>
       <div class="footer-col">
         <h4>Quick Links</h4>
@@ -1927,8 +1915,9 @@ Thank you Danny- I Can’t wait to have you back! 🧽 ✨”</p>
     if (s.phone) {
       document.querySelectorAll('.tel-link').forEach(function(a){
         a.href = 'tel:' + s.phone.replace(/\s+/g, '');
-        if (a.id === 'footerPhoneText') a.textContent = '📞 ' + s.phone;
       });
+      var footNum = document.getElementById('footerPhoneText');
+      if (footNum) footNum.textContent = s.phone;
       var heroNum = document.getElementById('heroPhoneNumber');
       if (heroNum) heroNum.textContent = s.phone;
       var waNumber = s.phone.replace(/\s+/g, '').replace(/^0/, '44');
