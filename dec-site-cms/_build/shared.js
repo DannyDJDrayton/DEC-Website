@@ -99,7 +99,7 @@ const HEAD_COMMON = `<script src="/dec-consent.js"></script>
 const HEADER = `<a class="skip" href="#main">Skip to content</a>
 <header class="site-head">
   <div class="nav">
-    <a href="/" aria-label="Drayton Exterior Cleaning home"><img src="/content/uploads/dec-logo.png" alt="Drayton Exterior Cleaning" width="120" height="40" style="height:40px;width:auto;"></a>
+    <a href="/" aria-label="Drayton Exterior Cleaning home"><img src="/content/uploads/dec-logo-header.png" alt="Drayton Exterior Cleaning" width="53" height="40" style="height:40px;width:auto;"></a>
     <nav class="nav-links" aria-label="Main">
       <a href="/services/">Services</a><a href="/areas/">Areas</a><a href="/prices.html">Prices</a><a href="/blog/">Blog</a><a href="/#reviews">Reviews</a>
       <a class="call-btn" href="tel:${TEL}" aria-label="Call ${PHONE}"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z"/></svg></a>

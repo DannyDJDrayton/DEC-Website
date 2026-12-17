@@ -1,6 +1,6 @@
 /* DEC blog styles - shared by /blog/ and every post page */
 :root{
-  --black:#14171A; --green:#4CAF3C; --green-dark:#3A8A2E; --green-tint:#EAF6E7;
+  --black:#14171A; --green:#72B600; --green-dark:#3F6E00; --green-tint:#EAF6E7;
   --grey:#4A4A4A; --line:rgba(20,23,26,0.12); --offwhite:#F7F8F6;
   --display:'Space Grotesk',system-ui,sans-serif; --body:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
 }

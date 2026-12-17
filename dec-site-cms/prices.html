@@ -38,7 +38,7 @@
   :root{
     --black:#14171A; --black-soft:#1D2124;
     --white:#FFFFFF; --offwhite:#F7F8F6;
-    --green:#4CAF3C; --green-dark:#3A8A2E; --green-tint:#EAF6E7;
+    --green:#72B600; --green-dark:#3F6E00; --green-tint:#EAF6E7;
     --grey:#4A4A4A; --line:rgba(20,23,26,0.12);
     --display:'Space Grotesk',sans-serif; --body:'Inter',sans-serif; --mono:'Inter',sans-serif;
     --radius:12px;
@@ -62,7 +62,7 @@
   .dec-price-note{text-align:center; max-width:640px; margin:20px auto 0; font-size:0.9rem; opacity:0.75;}
   .dec-steps{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px; counter-reset:step; list-style:none; padding:0; margin:0;}
   .dec-steps li{background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:22px; counter-increment:step;}
-  .dec-steps li::before{content:counter(step); display:inline-flex; width:32px; height:32px; border-radius:50%; background:var(--green); color:#fff; font-weight:800; align-items:center; justify-content:center; margin-bottom:10px;}
+  .dec-steps li::before{content:counter(step); display:inline-flex; width:32px; height:32px; border-radius:50%; background:var(--green); color:#1E2328; font-weight:800; align-items:center; justify-content:center; margin-bottom:10px;}
   .dec-steps h3{font-size:1.05rem; margin-bottom:6px;}
   .dec-faq{max-width:760px; margin:0 auto;}
   .dec-faq details{border-bottom:1px solid var(--line); padding:16px 0;}
@@ -72,8 +72,8 @@
   .section-head h1,.section-head h2{font-size:clamp(1.7rem,3vw,2.2rem); font-weight:800;}
   .section-head p{margin-top:12px; opacity:0.75;}
   .btn{display:inline-flex; align-items:center; gap:8px; font-family:var(--body); font-weight:700; font-size:0.94rem; padding:13px 24px; border-radius:8px; border:2px solid transparent; cursor:pointer; transition:transform .15s ease, box-shadow .15s ease;}
-  .btn-green{background:var(--green); color:#fff; box-shadow:0 6px 16px rgba(76,175,60,0.3);}
-  .btn-green:hover{background:var(--green-dark); transform:translateY(-1px);}
+  .btn-green{background:var(--green); color:#1E2328; box-shadow:0 6px 16px rgba(114,182,0,0.3);}
+  .btn-green:hover{background:#82C800; transform:translateY(-1px);}
   .btn-outline-dark{background:#fff; color:var(--black); border-color:var(--black);}
   .btn-outline-dark:hover{background:var(--black); color:#fff;}
   .btn-outline-dark:disabled{opacity:0.6; cursor:default;}
