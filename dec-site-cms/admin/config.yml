@@ -14,8 +14,7 @@ collections:
         name: "settings"
         fields:
           - { label: "Phone Number", name: "phone", widget: "string", required: false, hint: "e.g. 07788 123456" }
-          - { label: "Hero Photo (right side of homepage)", name: "heroImage", widget: "image", required: false }
-          - { label: "Van Photo (in the black 'Why Choose DEC' section)", name: "vanImage", widget: "image", required: false }
+          - { label: "Photo of Danny (the 'Meet Danny' section on the homepage)", name: "heroImage", widget: "image", required: false }
 
   - name: "blog"
     label: "Blog Posts"

@@ -52,11 +52,11 @@
   function injectStyles() {
     if (document.getElementById('dec-cc-style')) return;
     var css =
-      '#dec-cc{position:fixed;left:16px;right:16px;bottom:16px;z-index:1000;max-width:560px;margin:0 auto;background:#14171A;color:#fff;border-radius:12px;padding:18px 20px;box-shadow:0 18px 40px rgba(0,0,0,.25);font-family:Inter,system-ui,sans-serif;font-size:.92rem;line-height:1.5}' +
+      '#dec-cc{position:fixed;left:16px;right:16px;bottom:16px;z-index:1000;max-width:560px;margin:0 auto;background:#16241B;color:#fff;border-radius:12px;padding:18px 20px;box-shadow:0 18px 40px rgba(0,0,0,.25);font-family:Hanken Grotesk,system-ui,sans-serif;font-size:.92rem;line-height:1.5}' +
       '#dec-cc p{margin:0 0 14px}' +
       '#dec-cc a{color:#9BE08F;text-decoration:underline}' +
       '#dec-cc .dec-cc-btns{display:flex;gap:10px;flex-wrap:wrap}' +
-      '#dec-cc button{flex:1 1 140px;min-height:44px;border-radius:8px;font:700 .92rem Inter,system-ui,sans-serif;cursor:pointer;border:2px solid #fff;background:#fff;color:#14171A}' +
+      '#dec-cc button{flex:1 1 140px;min-height:44px;border-radius:8px;font:700 .92rem Hanken Grotesk,system-ui,sans-serif;cursor:pointer;border:2px solid #fff;background:#fff;color:#16241B}' +
       '#dec-cc button:focus-visible{outline:3px solid #9BE08F;outline-offset:2px}';
     var st = document.createElement('style');
     st.id = 'dec-cc-style';

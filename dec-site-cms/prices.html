@@ -26,8 +26,8 @@
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png">
-<link rel="preload" href="/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/marcellus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
 
 <!-- Cookie consent: Google Analytics only loads after "Accept" -->
@@ -36,11 +36,11 @@
 
 <style>
   :root{
-    --black:#14171A; --black-soft:#1D2124;
+    --black:#16241B; --black-soft:#1F3026;
     --white:#FFFFFF; --offwhite:#F7F8F6;
     --green:#72B600; --green-dark:#3F6E00; --green-tint:#EAF6E7;
-    --grey:#4A4A4A; --line:rgba(20,23,26,0.12);
-    --display:'Space Grotesk',sans-serif; --body:'Inter',sans-serif; --mono:'Inter',sans-serif;
+    --grey:#4A4A4A; --line:rgba(22,36,27,0.12);
+    --display:'Marcellus',sans-serif; --body:'Hanken Grotesk',sans-serif; --mono:'Hanken Grotesk',sans-serif;
     --radius:12px;
   }
   *{box-sizing:border-box;}
@@ -78,7 +78,7 @@
   .btn-outline-dark:hover{background:var(--black); color:#fff;}
   .btn-outline-dark:disabled{opacity:0.6; cursor:default;}
   header{position:sticky; top:0; z-index:50; background:rgba(255,255,255,0.92); backdrop-filter:blur(10px); border-bottom:1px solid var(--line);}
-  .nav{display:flex; align-items:center; justify-content:space-between; padding:14px 0; gap:20px;}
+  .nav{display:flex; align-items:center; justify-content:space-between; padding:14px 20px; gap:20px;}
   .brand{display:flex; flex-direction:column; line-height:1;}
   nav.links{display:flex; align-items:center; gap:26px;}
   nav.links a{font-size:0.92rem; font-weight:600; color:var(--black); opacity:0.8;}
@@ -103,7 +103,7 @@
   }
   .calc-card{
     position:relative; background:#fff; border:1px solid var(--line); border-radius:16px;
-    box-shadow:0 24px 48px rgba(20,23,26,0.07); max-width:640px; margin:0 auto; overflow:hidden;
+    box-shadow:0 24px 48px rgba(22,36,27,0.07); max-width:640px; margin:0 auto; overflow:hidden;
   }
   .calc-card-accent{ height:4px; width:100%; background:linear-gradient(90deg, var(--green) 0%, var(--green-dark) 100%); }
   .calc-body{ padding:36px 40px 32px; }
@@ -150,6 +150,7 @@
   }
   a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--green-dark); outline-offset:2px;}
 </style>
+<link rel="stylesheet" href="/dec-look.css">
 </head>
 <body>
 <header>
@@ -509,7 +510,7 @@
   }
   .calc-card{
     position:relative; background:#fff; border:1px solid var(--line); border-radius:16px;
-    box-shadow:0 24px 48px rgba(20,23,26,0.07); max-width:640px; margin:0 auto; overflow:hidden;
+    box-shadow:0 24px 48px rgba(22,36,27,0.07); max-width:640px; margin:0 auto; overflow:hidden;
   }
   .calc-card-accent{
     height:4px; width:100%;

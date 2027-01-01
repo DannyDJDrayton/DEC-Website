@@ -1,0 +1,19 @@
+/* DEC new look (January 2027): shared by every page, loaded after each page's own styles.
+   Marcellus only comes in one weight, so headings are never bolded. */
+h1,h2,h3,h4,.dec-price-table caption,.calc-total,.calc-fb-help-title,.svc-links strong{font-weight:400 !important; font-synthesis:none; letter-spacing:0 !important; text-wrap:balance;}
+.faq summary,.dec-faq summary{font-family:var(--body); font-weight:600;}
+.foot-h{font-family:var(--body); font-weight:600 !important; text-transform:none; font-size:0.9rem; letter-spacing:0 !important;}
+.eyebrow,.calc-result-label,.mini{text-transform:none; letter-spacing:0; font-size:0.95rem; font-weight:600;}
+/* One small corner size for buttons, fields and photos; soft glows removed */
+.btn,.calc-reveal-btn,.calc-followup-btn,.calc-fb-send,.calc-fb-ask{border-radius:4px !important; box-shadow:none !important; font-weight:600;}
+.calc-card{border-radius:4px !important;}
+.booking-panel,.book,.cta,.covers,.danny,.review,.area-card,.post-card,.pg-photo,.cover,.svc-links a{border-radius:4px;}
+.calc-card,.booking-panel{box-shadow:0 30px 60px -30px rgba(22,36,27,0.28);}
+.calc-card-accent{display:none;}
+.calc-step-btn,.calc-qty,.calc-fb-price span{font-family:var(--body) !important; font-weight:600;}
+.calc-select,.field input,.field select,.field textarea{border-radius:4px;}
+.calc-followup .calc-email-input,.calc-fb-input,.calc-fb-price input{border-radius:4px;}
+.post-card:hover,a.area-card:hover{box-shadow:none;}
+.post h1,.pg h1,.list-hero h1{font-size:clamp(2.2rem,5.4vw,3.3rem); line-height:1.1;}
+.pg-section > h2,.body h2,.more-posts > h2{font-size:1.8rem;}
+.section-head h1,.section-head h2{font-size:clamp(2rem,3.8vw,2.9rem); line-height:1.12;}

@@ -7,7 +7,7 @@
 'use strict';
 
 const ORIGIN = 'https://draytonclean.co.uk';
-const DEFAULT_SHARE = '/content/uploads/og-image.png';
+const DEFAULT_SHARE = '/content/uploads/share-dec-2027.jpg';
 const PHONE = '07367 298 499', TEL = '+447367298499', WA = '447367298499';
 
 // The villages and services, in the order they appear in menus and footers.
@@ -91,10 +91,11 @@ const HEAD_COMMON = `<script src="/dec-consent.js"></script>
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-<link rel="preload" href="/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/marcellus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/_build/blog.css">`;
+<link rel="stylesheet" href="/_build/blog.css">
+<link rel="stylesheet" href="/dec-look.css">`;
 
 const HEADER = `<a class="skip" href="#main">Skip to content</a>
 <header class="site-head">
