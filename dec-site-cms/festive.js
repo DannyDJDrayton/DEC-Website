@@ -40,7 +40,7 @@
 
   var css = '' +
     /* Banner */
-    '.dec-xmas-bar{position:relative;z-index:60;background:#1E2328;color:#fff;font-family:Inter,system-ui,sans-serif;font-size:.9rem;line-height:1.4;}' +
+    '.dec-xmas-bar{position:relative;z-index:60;background:#1E2328;color:#fff;font-family:Hanken Grotesk,system-ui,sans-serif;font-size:.9rem;line-height:1.4;}' +
     '.dec-xmas-bar .in{max-width:1160px;margin:0 auto;padding:10px 52px 10px 20px;display:flex;align-items:center;justify-content:center;gap:10px 16px;flex-wrap:wrap;text-align:center;}' +
     '.dec-xmas-bar .star{color:#72B600;font-size:1.05rem;}' +
     '.dec-xmas-bar a.go{color:#1E2328;background:#72B600;font-weight:700;padding:5px 14px;border-radius:999px;white-space:nowrap;text-decoration:none;}' +
